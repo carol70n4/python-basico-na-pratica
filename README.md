@@ -19,9 +19,9 @@ Os arquivos estão organizados por assunto e contemplam os seguintes conceitos:
 
 ## 🛠️ Tecnologias
 
-- **Linguagem:** Python
-- **Editor:** Visual Studio Code
-- **Versionamento:** Git e GitHub
+- **Linguagem:** Python;
+- **Editor:** Visual Studio Code;
+- **Versionamento:** Git e GitHub.
 
 ## 🚀 Como executar
 
